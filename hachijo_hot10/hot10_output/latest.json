@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T10:12:14.127244+09:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:25:39.891083+09:00",
   "chart": [
     {
       "rank": 1,
-      "track_id": 645,
-      "artist": "チューリップ",
-      "title": "青春の影",
-      "movement": "→",
-      "days_at_number_1": 2,
-      "top10_streak": 3
-    },
-    {
-      "rank": 2,
       "track_id": 937,
       "artist": "Alvvays",
       "title": "Archie, Marry Me",
-      "movement": "NEW",
+      "movement": "↑1",
+      "days_at_number_1": 1,
+      "top10_streak": 2
+    },
+    {
+      "rank": 2,
+      "track_id": 645,
+      "artist": "チューリップ",
+      "title": "青春の影",
+      "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 4
     },
     {
       "rank": 3,
@@ -27,70 +27,70 @@
       "title": "Hamihadarigeri",
       "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 4
     },
     {
       "rank": 4,
-      "track_id": 1660,
-      "artist": "COWPERS",
-      "title": "Curve",
-      "movement": "↓2",
+      "track_id": 718,
+      "artist": "友部正人",
+      "title": "夕日は昇る",
+      "movement": "NEW",
       "days_at_number_1": 0,
-      "top10_streak": 6
+      "top10_streak": 1
     },
     {
       "rank": 5,
-      "track_id": 1655,
-      "artist": "モーモールルギャバン",
-      "title": "サイケな恋人",
+      "track_id": 1660,
+      "artist": "COWPERS",
+      "title": "Curve",
       "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 6
+      "top10_streak": 7
     },
     {
       "rank": 6,
+      "track_id": 595,
+      "artist": "TRF",
+      "title": "BOY MEETS GIRL",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 7,
       "track_id": 339,
       "artist": "フジファブリック",
       "title": "茜色の夕日",
       "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 5
-    },
-    {
-      "rank": 7,
-      "track_id": 110,
-      "artist": "乙女絵画",
-      "title": "軛",
-      "movement": "NEW",
-      "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 6
     },
     {
       "rank": 8,
-      "track_id": 1375,
-      "artist": "Soundgarden",
-      "title": "Black Hole Sun",
-      "movement": "NEW",
-      "days_at_number_1": 0,
-      "top10_streak": 1
-    },
-    {
-      "rank": 9,
-      "track_id": 305,
-      "artist": "GO!GO!7188",
-      "title": "こいのうた",
+      "track_id": 110,
+      "artist": "乙女絵画",
+      "title": "軛",
       "movement": "↓1",
       "days_at_number_1": 0,
       "top10_streak": 2
     },
     {
-      "rank": 10,
-      "track_id": 88,
-      "artist": "Laura day romance",
-      "title": "sad number",
-      "movement": "↓4",
+      "rank": 9,
+      "track_id": 1224,
+      "artist": "Adele",
+      "title": "Rolling in the Deep",
+      "movement": "NEW",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 1
+    },
+    {
+      "rank": 10,
+      "track_id": 1269,
+      "artist": "LMFAO",
+      "title": "Party Rock Anthem",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
     }
   ]
 }
