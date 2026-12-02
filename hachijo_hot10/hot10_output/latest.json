@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T17:22:11.886535+09:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T23:56:12.372846+09:00",
   "chart": [
     {
       "rank": 1,
-      "track_id": 1305,
-      "artist": "鼓童",
-      "title": "凰（おおとり）",
-      "movement": "↑5",
-      "days_at_number_1": 1,
-      "top10_streak": 2
-    },
-    {
-      "rank": 2,
-      "track_id": 937,
-      "artist": "Alvvays",
-      "title": "Archie, Marry Me",
-      "movement": "→",
-      "days_at_number_1": 0,
-      "top10_streak": 4
-    },
-    {
-      "rank": 3,
       "track_id": 1091,
       "artist": "The Cure",
       "title": "Boys Don’t Cry",
-      "movement": "↑5",
-      "days_at_number_1": 0,
-      "top10_streak": 2
-    },
-    {
-      "rank": 4,
-      "track_id": 718,
-      "artist": "友部正人",
-      "title": "夕日は昇る",
-      "movement": "↓3",
-      "days_at_number_1": 0,
+      "movement": "↑2",
+      "days_at_number_1": 1,
       "top10_streak": 3
     },
     {
-      "rank": 5,
-      "track_id": 595,
-      "artist": "TRF",
-      "title": "BOY MEETS GIRL",
+      "rank": 2,
+      "track_id": 1305,
+      "artist": "鼓童",
+      "title": "凰（おおとり）",
       "movement": "↓1",
       "days_at_number_1": 0,
       "top10_streak": 3
     },
     {
-      "rank": 6,
+      "rank": 3,
+      "track_id": 1225,
+      "artist": "Sia",
+      "title": "Chandelier",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 4,
       "track_id": 1353,
       "artist": "Manic Street Preachers",
       "title": "If You Tolerate This Your Children Will Be Next",
-      "movement": "NEW",
+      "movement": "↑2",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 2
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "track_id": 937,
+      "artist": "Alvvays",
+      "title": "Archie, Marry Me",
+      "movement": "↓3",
+      "days_at_number_1": 0,
+      "top10_streak": 5
+    },
+    {
+      "rank": 6,
       "track_id": 1587,
       "artist": "Teenage Fanclub",
       "title": "The Concept",
-      "movement": "NEW",
+      "movement": "↑1",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 2
     },
     {
-      "rank": 8,
+      "rank": 7,
       "track_id": 1640,
       "artist": "AOKI takamasa",
       "title": "Mirabeau",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 8,
+      "track_id": 733,
+      "artist": "亜蘭知子",
+      "title": "I'm In Love",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
     },
     {
       "rank": 9,
-      "track_id": 645,
-      "artist": "チューリップ",
-      "title": "青春の影",
-      "movement": "↓6",
+      "track_id": 595,
+      "artist": "TRF",
+      "title": "BOY MEETS GIRL",
+      "movement": "↓4",
       "days_at_number_1": 0,
-      "top10_streak": 6
+      "top10_streak": 4
     },
     {
       "rank": 10,
-      "track_id": 1660,
-      "artist": "COWPERS",
-      "title": "Curve",
-      "movement": "↓3",
+      "track_id": 799,
+      "artist": "チャラン・ポ・ランタン",
+      "title": "進め、たまに逃げても",
+      "movement": "NEW",
       "days_at_number_1": 0,
-      "top10_streak": 9
+      "top10_streak": 1
     }
   ]
 }
