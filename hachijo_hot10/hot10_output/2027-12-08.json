@@ -1,0 +1,96 @@
+{
+  "date": "2027-12-08",
+  "generated_at": "2027-12-08T03:00:00+09:00",
+  "chart": [
+    {
+      "rank": 1,
+      "track_id": 697,
+      "artist": "吉田美奈子",
+      "title": "恋は流星",
+      "movement": "↑2",
+      "days_at_number_1": 1,
+      "top10_streak": 2
+    },
+    {
+      "rank": 2,
+      "track_id": 1589,
+      "artist": "Massive Attack",
+      "title": "Unfinished Sympathy",
+      "movement": "→",
+      "days_at_number_1": 0,
+      "top10_streak": 3
+    },
+    {
+      "rank": 3,
+      "track_id": 199,
+      "artist": "台風クラブ",
+      "title": "台風銀座",
+      "movement": "↑2",
+      "days_at_number_1": 0,
+      "top10_streak": 5
+    },
+    {
+      "rank": 4,
+      "track_id": 674,
+      "artist": "来生たかお",
+      "title": "夢の途中",
+      "movement": "→",
+      "days_at_number_1": 0,
+      "top10_streak": 6
+    },
+    {
+      "rank": 5,
+      "track_id": 460,
+      "artist": "Mr.Children",
+      "title": "CROSS ROAD",
+      "movement": "↑2",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    },
+    {
+      "rank": 6,
+      "track_id": 1708,
+      "artist": "Korekyojinn",
+      "title": "Arabesque",
+      "movement": "RE",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 7,
+      "track_id": 1287,
+      "artist": "EXO",
+      "title": "Growl",
+      "movement": "RE",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 8,
+      "track_id": 1065,
+      "artist": "Marvin Gaye",
+      "title": "Mercy Mercy Me (The Ecology)",
+      "movement": "↑2",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 9,
+      "track_id": 161,
+      "artist": "YOUR SONG IS GOOD",
+      "title": "あいつによろしく",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 10,
+      "track_id": 1026,
+      "artist": "Björk",
+      "title": "Hyper-ballad",
+      "movement": "↓9",
+      "days_at_number_1": 0,
+      "top10_streak": 7
+    }
+  ]
+}
