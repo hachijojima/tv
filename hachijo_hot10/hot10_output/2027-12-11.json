@@ -1,0 +1,96 @@
+{
+  "date": "2027-12-11",
+  "generated_at": "2027-12-11T03:00:00+09:00",
+  "chart": [
+    {
+      "rank": 1,
+      "track_id": 1287,
+      "artist": "EXO",
+      "title": "Growl",
+      "movement": "↑1",
+      "days_at_number_1": 1,
+      "top10_streak": 4
+    },
+    {
+      "rank": 2,
+      "track_id": 1340,
+      "artist": "Blur",
+      "title": "Beetlebum",
+      "movement": "↑2",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 3,
+      "track_id": 652,
+      "artist": "松山千春",
+      "title": "大空と大地の中で",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 4,
+      "track_id": 1065,
+      "artist": "Marvin Gaye",
+      "title": "Mercy Mercy Me (The Ecology)",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 5
+    },
+    {
+      "rank": 5,
+      "track_id": 1632,
+      "artist": "YOU THE ROCK★",
+      "title": "HOO! EI! HO! '98",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 6,
+      "track_id": 1596,
+      "artist": "奥山ハツ",
+      "title": "太鼓節",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 7,
+      "track_id": 301,
+      "artist": "SEAGULL SCREAMING KISS HER KISS HER",
+      "title": "SENTIMENTAL JOURNEY",
+      "movement": "↓6",
+      "days_at_number_1": 0,
+      "top10_streak": 3
+    },
+    {
+      "rank": 8,
+      "track_id": 634,
+      "artist": "吉田美奈子",
+      "title": "夢で逢えたら",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 9,
+      "track_id": 1708,
+      "artist": "Korekyojinn",
+      "title": "Arabesque",
+      "movement": "↓3",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    },
+    {
+      "rank": 10,
+      "track_id": 1214,
+      "artist": "Ariana Grande",
+      "title": "Into You",
+      "movement": "RE",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    }
+  ]
+}
