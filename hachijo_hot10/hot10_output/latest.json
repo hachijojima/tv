@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T17:57:02.743720+09:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T18:12:33.257038+09:00",
   "chart": [
     {
       "rank": 1,
       "track_id": 1291,
       "artist": "KARA",
       "title": "Mister",
-      "movement": "↑1",
-      "days_at_number_1": 1,
-      "top10_streak": 2
+      "movement": "→",
+      "days_at_number_1": 2,
+      "top10_streak": 3
     },
     {
       "rank": 2,
-      "track_id": 109,
-      "artist": "アカシック",
-      "title": "今日から夜は家にいるよ",
-      "movement": "↓1",
+      "track_id": 1242,
+      "artist": "Avicii",
+      "title": "Levels",
+      "movement": "↑4",
       "days_at_number_1": 0,
       "top10_streak": 3
     },
@@ -25,69 +25,69 @@
       "track_id": 1283,
       "artist": "Stray Kids",
       "title": "God's Menu",
-      "movement": "↑1",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 4
+      "top10_streak": 5
     },
     {
       "rank": 4,
       "track_id": 1642,
       "artist": "Jazztronik",
       "title": "Samurai",
-      "movement": "↑1",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 4
     },
     {
       "rank": 5,
       "track_id": 539,
       "artist": "KAN",
       "title": "まゆみ",
-      "movement": "NEW",
-      "days_at_number_1": 0,
-      "top10_streak": 1
-    },
-    {
-      "rank": 6,
-      "track_id": 1242,
-      "artist": "Avicii",
-      "title": "Levels",
-      "movement": "↑3",
+      "movement": "→",
       "days_at_number_1": 0,
       "top10_streak": 2
     },
     {
-      "rank": 7,
-      "track_id": 600,
-      "artist": "シャ乱Q",
-      "title": "いいわけ",
+      "rank": 6,
+      "track_id": 109,
+      "artist": "アカシック",
+      "title": "今日から夜は家にいるよ",
       "movement": "↓4",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 4
     },
     {
-      "rank": 8,
+      "rank": 7,
       "track_id": 934,
       "artist": "The Wannadies",
       "title": "You and Me Song",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 8,
+      "track_id": 1086,
+      "artist": "Queen",
+      "title": "Somebody to Love",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
     },
     {
       "rank": 9,
-      "track_id": 1694,
-      "artist": "ソウル・フラワー・モノノケ・サミット",
-      "title": "アリラン",
-      "movement": "↓1",
+      "track_id": 600,
+      "artist": "シャ乱Q",
+      "title": "いいわけ",
+      "movement": "↓2",
       "days_at_number_1": 0,
       "top10_streak": 4
     },
     {
       "rank": 10,
-      "track_id": 1251,
-      "artist": "Kygo",
-      "title": "Firestone (feat. Conrad Sewell)",
+      "track_id": 259,
+      "artist": "ドミコ",
+      "title": "ペーパーロールスター",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
