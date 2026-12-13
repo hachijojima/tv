@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T18:12:33.257038+09:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T16:21:11.362207+09:00",
   "chart": [
     {
       "rank": 1,
-      "track_id": 1291,
-      "artist": "KARA",
-      "title": "Mister",
-      "movement": "→",
-      "days_at_number_1": 2,
-      "top10_streak": 3
-    },
-    {
-      "rank": 2,
       "track_id": 1242,
       "artist": "Avicii",
       "title": "Levels",
-      "movement": "↑4",
+      "movement": "↑1",
+      "days_at_number_1": 1,
+      "top10_streak": 4
+    },
+    {
+      "rank": 2,
+      "track_id": 1291,
+      "artist": "KARA",
+      "title": "Mister",
+      "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 4
     },
     {
       "rank": 3,
@@ -27,16 +27,16 @@
       "title": "God's Menu",
       "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 5
+      "top10_streak": 6
     },
     {
       "rank": 4,
-      "track_id": 1642,
-      "artist": "Jazztronik",
-      "title": "Samurai",
-      "movement": "→",
+      "track_id": 1076,
+      "artist": "Alicia Keys",
+      "title": "If I Ain’t Got You",
+      "movement": "NEW",
       "days_at_number_1": 0,
-      "top10_streak": 4
+      "top10_streak": 1
     },
     {
       "rank": 5,
@@ -45,52 +45,52 @@
       "title": "まゆみ",
       "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 2
+      "top10_streak": 3
     },
     {
       "rank": 6,
-      "track_id": 109,
-      "artist": "アカシック",
-      "title": "今日から夜は家にいるよ",
-      "movement": "↓4",
+      "track_id": 42,
+      "artist": "D.A.N.",
+      "title": "Native Dancer",
+      "movement": "NEW",
       "days_at_number_1": 0,
-      "top10_streak": 4
+      "top10_streak": 1
     },
     {
       "rank": 7,
-      "track_id": 934,
-      "artist": "The Wannadies",
-      "title": "You and Me Song",
+      "track_id": 1086,
+      "artist": "Queen",
+      "title": "Somebody to Love",
       "movement": "↑1",
       "days_at_number_1": 0,
       "top10_streak": 2
     },
     {
       "rank": 8,
-      "track_id": 1086,
-      "artist": "Queen",
-      "title": "Somebody to Love",
-      "movement": "NEW",
+      "track_id": 1642,
+      "artist": "Jazztronik",
+      "title": "Samurai",
+      "movement": "↓4",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 5
     },
     {
       "rank": 9,
-      "track_id": 600,
-      "artist": "シャ乱Q",
-      "title": "いいわけ",
-      "movement": "↓2",
+      "track_id": 109,
+      "artist": "アカシック",
+      "title": "今日から夜は家にいるよ",
+      "movement": "↓3",
       "days_at_number_1": 0,
-      "top10_streak": 4
+      "top10_streak": 5
     },
     {
       "rank": 10,
       "track_id": 259,
       "artist": "ドミコ",
       "title": "ペーパーロールスター",
-      "movement": "NEW",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 2
     }
   ]
 }
