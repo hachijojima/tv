@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T16:24:50.118073+09:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T22:43:52.102253+09:00",
   "chart": [
     {
       "rank": 1,
-      "track_id": 1076,
-      "artist": "Alicia Keys",
-      "title": "If I Ain’t Got You",
-      "movement": "↑3",
-      "days_at_number_1": 1,
-      "top10_streak": 2
-    },
-    {
-      "rank": 2,
       "track_id": 539,
       "artist": "KAN",
       "title": "まゆみ",
-      "movement": "↑3",
+      "movement": "↑1",
+      "days_at_number_1": 1,
+      "top10_streak": 5
+    },
+    {
+      "rank": 2,
+      "track_id": 1076,
+      "artist": "Alicia Keys",
+      "title": "If I Ain’t Got You",
+      "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 4
+      "top10_streak": 3
     },
     {
       "rank": 3,
       "track_id": 1242,
       "artist": "Avicii",
       "title": "Levels",
-      "movement": "↓2",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 5
+      "top10_streak": 6
     },
     {
       "rank": 4,
       "track_id": 1291,
       "artist": "KARA",
       "title": "Mister",
-      "movement": "↓2",
-      "days_at_number_1": 0,
-      "top10_streak": 5
-    },
-    {
-      "rank": 5,
-      "track_id": 1283,
-      "artist": "Stray Kids",
-      "title": "God's Menu",
-      "movement": "↓2",
-      "days_at_number_1": 0,
-      "top10_streak": 7
-    },
-    {
-      "rank": 6,
-      "track_id": 42,
-      "artist": "D.A.N.",
-      "title": "Native Dancer",
       "movement": "→",
-      "days_at_number_1": 0,
-      "top10_streak": 2
-    },
-    {
-      "rank": 7,
-      "track_id": 1642,
-      "artist": "Jazztronik",
-      "title": "Samurai",
-      "movement": "↑1",
       "days_at_number_1": 0,
       "top10_streak": 6
     },
     {
-      "rank": 8,
-      "track_id": 1086,
-      "artist": "Queen",
-      "title": "Somebody to Love",
+      "rank": 5,
+      "track_id": 779,
+      "artist": "ヨルシカ",
+      "title": "ただ君に晴れ",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 6,
+      "track_id": 1283,
+      "artist": "Stray Kids",
+      "title": "God's Menu",
       "movement": "↓1",
+      "days_at_number_1": 0,
+      "top10_streak": 8
+    },
+    {
+      "rank": 7,
+      "track_id": 1332,
+      "artist": "R.E.M.",
+      "title": "Everybody Hurts",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 8,
+      "track_id": 1206,
+      "artist": "Beyoncé",
+      "title": "Single Ladies (Put a Ring on It)",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 9,
+      "track_id": 42,
+      "artist": "D.A.N.",
+      "title": "Native Dancer",
+      "movement": "↓3",
       "days_at_number_1": 0,
       "top10_streak": 3
     },
     {
-      "rank": 9,
-      "track_id": 421,
-      "artist": "Cornelius",
-      "title": "Point of View Point",
-      "movement": "NEW",
-      "days_at_number_1": 0,
-      "top10_streak": 1
-    },
-    {
       "rank": 10,
-      "track_id": 1047,
-      "artist": "Aphex Twin",
-      "title": "Xtal",
-      "movement": "NEW",
+      "track_id": 1642,
+      "artist": "Jazztronik",
+      "title": "Samurai",
+      "movement": "↓3",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 7
     }
   ]
 }
