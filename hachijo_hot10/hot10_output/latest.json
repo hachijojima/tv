@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:23:29.904390+09:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:48:51.086491+09:00",
   "chart": [
     {
       "rank": 1,
@@ -8,68 +8,68 @@
       "artist": "KAN",
       "title": "まゆみ",
       "movement": "→",
-      "days_at_number_1": 2,
-      "top10_streak": 6
+      "days_at_number_1": 3,
+      "top10_streak": 7
     },
     {
       "rank": 2,
       "track_id": 1332,
       "artist": "R.E.M.",
       "title": "Everybody Hurts",
-      "movement": "↑5",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 2
+      "top10_streak": 3
     },
     {
       "rank": 3,
       "track_id": 779,
       "artist": "ヨルシカ",
       "title": "ただ君に晴れ",
-      "movement": "↑2",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 2
+      "top10_streak": 3
     },
     {
       "rank": 4,
-      "track_id": 1222,
-      "artist": "Billie Eilish",
-      "title": "BIRDS OF A FEATHER",
+      "track_id": 1108,
+      "artist": "Portishead",
+      "title": "Glory Box",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
     },
     {
       "rank": 5,
-      "track_id": 1076,
-      "artist": "Alicia Keys",
-      "title": "If I Ain’t Got You",
-      "movement": "↓3",
+      "track_id": 1222,
+      "artist": "Billie Eilish",
+      "title": "BIRDS OF A FEATHER",
+      "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 4
+      "top10_streak": 2
     },
     {
       "rank": 6,
-      "track_id": 1206,
-      "artist": "Beyoncé",
-      "title": "Single Ladies (Put a Ring on It)",
-      "movement": "↑2",
+      "track_id": 1553,
+      "artist": "BONNIE PINK",
+      "title": "Forget Me Not",
+      "movement": "↑1",
       "days_at_number_1": 0,
       "top10_streak": 2
     },
     {
       "rank": 7,
-      "track_id": 1553,
-      "artist": "BONNIE PINK",
-      "title": "Forget Me Not",
-      "movement": "NEW",
+      "track_id": 1076,
+      "artist": "Alicia Keys",
+      "title": "If I Ain’t Got You",
+      "movement": "↓2",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 5
     },
     {
       "rank": 8,
-      "track_id": 1059,
-      "artist": "岡村靖幸",
-      "title": "あの娘ぼくがロングシュート決めたらどんな顔するだろう",
+      "track_id": 190,
+      "artist": "AAAMYYY",
+      "title": "HOME",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
@@ -79,18 +79,18 @@
       "track_id": 1584,
       "artist": "Elliott Smith",
       "title": "Between the Bars",
-      "movement": "NEW",
+      "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 2
     },
     {
       "rank": 10,
-      "track_id": 1291,
-      "artist": "KARA",
-      "title": "Mister",
-      "movement": "↓6",
+      "track_id": 1206,
+      "artist": "Beyoncé",
+      "title": "Single Ladies (Put a Ring on It)",
+      "movement": "↓4",
       "days_at_number_1": 0,
-      "top10_streak": 7
+      "top10_streak": 3
     }
   ]
 }
