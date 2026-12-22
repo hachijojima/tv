@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T09:07:41.017226+09:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:47:34.648738+09:00",
   "chart": [
     {
       "rank": 1,
       "track_id": 1207,
       "artist": "Bruno Mars",
       "title": "Just the Way You Are",
-      "movement": "↑2",
-      "days_at_number_1": 1,
-      "top10_streak": 2
+      "movement": "→",
+      "days_at_number_1": 2,
+      "top10_streak": 3
     },
     {
       "rank": 2,
-      "track_id": 1584,
-      "artist": "Elliott Smith",
-      "title": "Between the Bars",
-      "movement": "↓1",
+      "track_id": 1441,
+      "artist": "BLANKEY JET CITY",
+      "title": "ガソリンの揺れかた",
+      "movement": "↑4",
       "days_at_number_1": 0,
-      "top10_streak": 7
+      "top10_streak": 3
     },
     {
       "rank": 3,
-      "track_id": 768,
-      "artist": "小沢健二",
-      "title": "いちょう並木のセレナーデ",
-      "movement": "↓1",
-      "days_at_number_1": 0,
-      "top10_streak": 4
-    },
-    {
-      "rank": 4,
       "track_id": 738,
       "artist": "松田聖子",
       "title": "瑠璃色の地球",
-      "movement": "NEW",
+      "movement": "↑1",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 2
+    },
+    {
+      "rank": 4,
+      "track_id": 1584,
+      "artist": "Elliott Smith",
+      "title": "Between the Bars",
+      "movement": "↓2",
+      "days_at_number_1": 0,
+      "top10_streak": 8
     },
     {
       "rank": 5,
@@ -45,52 +45,52 @@
       "title": "Midnight Parade",
       "movement": "→",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 4
     },
     {
       "rank": 6,
-      "track_id": 1441,
-      "artist": "BLANKEY JET CITY",
-      "title": "ガソリンの揺れかた",
+      "track_id": 1635,
+      "artist": "MIC JACK PRODUCTION",
+      "title": "Seven Seas Voyage",
       "movement": "↑3",
       "days_at_number_1": 0,
-      "top10_streak": 2
+      "top10_streak": 4
     },
     {
       "rank": 7,
-      "track_id": 863,
-      "artist": "Saucy Dog",
-      "title": "結",
-      "movement": "↓3",
+      "track_id": 144,
+      "artist": "君島大空",
+      "title": "午後の反射光",
+      "movement": "NEW",
       "days_at_number_1": 0,
-      "top10_streak": 5
+      "top10_streak": 1
     },
     {
       "rank": 8,
-      "track_id": 1117,
-      "artist": "The Who",
-      "title": "Baba O’Riley",
+      "track_id": 1688,
+      "artist": "EP-4",
+      "title": "Lingua Franca-1",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
     },
     {
       "rank": 9,
-      "track_id": 1635,
-      "artist": "MIC JACK PRODUCTION",
-      "title": "Seven Seas Voyage",
+      "track_id": 1117,
+      "artist": "The Who",
+      "title": "Baba O’Riley",
       "movement": "↓1",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 2
     },
     {
       "rank": 10,
-      "track_id": 1174,
-      "artist": "Prince",
-      "title": "Purple Rain",
-      "movement": "NEW",
+      "track_id": 768,
+      "artist": "小沢健二",
+      "title": "いちょう並木のセレナーデ",
+      "movement": "↓7",
       "days_at_number_1": 0,
-      "top10_streak": 1
+      "top10_streak": 5
     }
   ]
 }
