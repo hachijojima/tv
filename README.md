@@ -50,6 +50,8 @@ PUBLICはSupabaseの`schedule_items`からNOW/NEXTだけを読み、YouTube公�
 
 `public.regenerate_schedule()`は現在時刻から最低72時間を生成します。通常cycleは `MUSIC → HACHIJO TAIKO → SPORTS → HACHIJO PICKS` 固定です。DAWN/SUNSETと22:30 JSTのTOKYO RELAYのみがhard cutです。毎日03:00 JSTは`pg_cron`が同じfunctionを実行します。
 
+17:00 JSTは「ごじのうた」（VOCAL PASSIONの10本から毎日ランダム抽選）に続けて「ごじすぎのうた」（従来の27曲）を放送します。設定・移行方法は[17時の2曲](docs/five-o-clock-songs.md)を参照してください。
+
 太鼓の全尺登録・末尾基準の1時間区間・年度混在のシャッフルについては、[太鼓ライブラリの登録ルールと2026年追加分](docs/taiko-library.md)を参照してください。
 
 ## DB
