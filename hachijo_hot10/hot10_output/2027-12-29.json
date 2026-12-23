@@ -1,0 +1,96 @@
+{
+  "date": "2027-12-29",
+  "generated_at": "2027-12-29T03:00:00+09:00",
+  "chart": [
+    {
+      "rank": 1,
+      "track_id": 1652,
+      "artist": "Kiiiiiii",
+      "title": "4 Little Joeys",
+      "movement": "↑1",
+      "days_at_number_1": 1,
+      "top10_streak": 6
+    },
+    {
+      "rank": 2,
+      "track_id": 862,
+      "artist": "緑黄色社会",
+      "title": "花になって",
+      "movement": "↓1",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    },
+    {
+      "rank": 3,
+      "track_id": 299,
+      "artist": "ハナレグミ",
+      "title": "家族の風景",
+      "movement": "↑3",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 4,
+      "track_id": 365,
+      "artist": "GOING UNDER GROUND",
+      "title": "ハートビート",
+      "movement": "↑5",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 5,
+      "track_id": 1600,
+      "artist": "いまみれん",
+      "title": "群青",
+      "movement": "↓2",
+      "days_at_number_1": 0,
+      "top10_streak": 8
+    },
+    {
+      "rank": 6,
+      "track_id": 352,
+      "artist": "Cymbals",
+      "title": "Highway Star, Speed Star",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 3
+    },
+    {
+      "rank": 7,
+      "track_id": 456,
+      "artist": "FIELD OF VIEW",
+      "title": "突然",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 8,
+      "track_id": 1455,
+      "artist": "羅針盤",
+      "title": "永遠のうた",
+      "movement": "RE",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 9,
+      "track_id": 1315,
+      "artist": "Nirvana",
+      "title": "Come As You Are",
+      "movement": "↓5",
+      "days_at_number_1": 0,
+      "top10_streak": 7
+    },
+    {
+      "rank": 10,
+      "track_id": 1310,
+      "artist": "Red Hot Chili Peppers",
+      "title": "Californication",
+      "movement": "↓5",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    }
+  ]
+}
