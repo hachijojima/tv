@@ -1,0 +1,96 @@
+{
+  "date": "2027-12-31",
+  "generated_at": "2027-12-31T03:00:00+09:00",
+  "chart": [
+    {
+      "rank": 1,
+      "track_id": 365,
+      "artist": "GOING UNDER GROUND",
+      "title": "ハートビート",
+      "movement": "→",
+      "days_at_number_1": 2,
+      "top10_streak": 4
+    },
+    {
+      "rank": 2,
+      "track_id": 352,
+      "artist": "Cymbals",
+      "title": "Highway Star, Speed Star",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 5
+    },
+    {
+      "rank": 3,
+      "track_id": 1308,
+      "artist": "鼓童",
+      "title": "屋台囃子",
+      "movement": "↑5",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 4,
+      "track_id": 1455,
+      "artist": "羅針盤",
+      "title": "永遠のうた",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 3
+    },
+    {
+      "rank": 5,
+      "track_id": 1241,
+      "artist": "Avicii",
+      "title": "Wake Me Up",
+      "movement": "↑4",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 6,
+      "track_id": 299,
+      "artist": "ハナレグミ",
+      "title": "家族の風景",
+      "movement": "↓4",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    },
+    {
+      "rank": 7,
+      "track_id": 1692,
+      "artist": "Merzbow",
+      "title": "Woodpecker No.1",
+      "movement": "RE",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 8,
+      "track_id": 1346,
+      "artist": "Garbage",
+      "title": "Stupid Girl",
+      "movement": "↓1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 9,
+      "track_id": 617,
+      "artist": "DREAMS COME TRUE",
+      "title": "決戦は金曜日",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 10,
+      "track_id": 763,
+      "artist": "シュガー・ベイブ",
+      "title": "SHOW",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    }
+  ]
+}
