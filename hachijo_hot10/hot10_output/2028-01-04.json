@@ -1,0 +1,96 @@
+{
+  "date": "2028-01-04",
+  "generated_at": "2028-01-04T03:00:00+09:00",
+  "chart": [
+    {
+      "rank": 1,
+      "track_id": 1027,
+      "artist": "boygenius",
+      "title": "Not Strong Enough",
+      "movement": "↑1",
+      "days_at_number_1": 1,
+      "top10_streak": 4
+    },
+    {
+      "rank": 2,
+      "track_id": 367,
+      "artist": "スネオヘアー",
+      "title": "逆様ブリッジ",
+      "movement": "↑2",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 3,
+      "track_id": 733,
+      "artist": "亜蘭知子",
+      "title": "I'm In Love",
+      "movement": "↑6",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 4,
+      "track_id": 425,
+      "artist": "サニーデイ・サービス",
+      "title": "白い恋人",
+      "movement": "↓3",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    },
+    {
+      "rank": 5,
+      "track_id": 937,
+      "artist": "Alvvays",
+      "title": "Archie, Marry Me",
+      "movement": "↑3",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 6,
+      "track_id": 636,
+      "artist": "鈴木茂",
+      "title": "砂の女",
+      "movement": "RE",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 7,
+      "track_id": 1241,
+      "artist": "Avicii",
+      "title": "Wake Me Up",
+      "movement": "↓2",
+      "days_at_number_1": 0,
+      "top10_streak": 6
+    },
+    {
+      "rank": 8,
+      "track_id": 1692,
+      "artist": "Merzbow",
+      "title": "Woodpecker No.1",
+      "movement": "↓5",
+      "days_at_number_1": 0,
+      "top10_streak": 5
+    },
+    {
+      "rank": 9,
+      "track_id": 749,
+      "artist": "大貫妙子",
+      "title": "海と少年",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
+    },
+    {
+      "rank": 10,
+      "track_id": 1359,
+      "artist": "Franz Ferdinand",
+      "title": "Take Me Out",
+      "movement": "→",
+      "days_at_number_1": 0,
+      "top10_streak": 3
+    }
+  ]
+}
