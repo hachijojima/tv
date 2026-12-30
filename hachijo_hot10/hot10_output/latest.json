@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T08:11:07.429508+09:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:37:29.746651+09:00",
   "chart": [
     {
       "rank": 1,
-      "track_id": 468,
-      "artist": "X JAPAN",
-      "title": "DAHLIA",
-      "movement": "↑1",
-      "days_at_number_1": 1,
-      "top10_streak": 4
-    },
-    {
-      "rank": 2,
-      "track_id": 1663,
-      "artist": "MAD3",
-      "title": "Jack the Violence",
-      "movement": "↓1",
-      "days_at_number_1": 0,
-      "top10_streak": 6
-    },
-    {
-      "rank": 3,
       "track_id": 1109,
       "artist": "Radiohead",
       "title": "Everything In Its Right Place",
-      "movement": "NEW",
-      "days_at_number_1": 0,
-      "top10_streak": 1
+      "movement": "↑2",
+      "days_at_number_1": 1,
+      "top10_streak": 2
     },
     {
-      "rank": 4,
+      "rank": 2,
+      "track_id": 468,
+      "artist": "X JAPAN",
+      "title": "DAHLIA",
+      "movement": "↓1",
+      "days_at_number_1": 0,
+      "top10_streak": 5
+    },
+    {
+      "rank": 3,
       "track_id": 11,
       "artist": "MONO NO AWARE",
       "title": "異邦人",
-      "movement": "↓1",
+      "movement": "↑1",
       "days_at_number_1": 0,
-      "top10_streak": 3
+      "top10_streak": 4
+    },
+    {
+      "rank": 4,
+      "track_id": 927,
+      "artist": "Swing Out Sister",
+      "title": "Breakout",
+      "movement": "NEW",
+      "days_at_number_1": 0,
+      "top10_streak": 1
     },
     {
       "rank": 5,
       "track_id": 325,
       "artist": "SAKEROCK",
       "title": "慰安旅行",
-      "movement": "↑1",
-      "days_at_number_1": 0,
-      "top10_streak": 4
-    },
-    {
-      "rank": 6,
-      "track_id": 315,
-      "artist": "BEAT CRUSADERS",
-      "title": "HIT IN THE USA",
-      "movement": "↓1",
-      "days_at_number_1": 0,
-      "top10_streak": 3
-    },
-    {
-      "rank": 7,
-      "track_id": 728,
-      "artist": "角松敏生",
-      "title": "If You Wanna Dance",
       "movement": "→",
-      "days_at_number_1": 0,
-      "top10_streak": 6
-    },
-    {
-      "rank": 8,
-      "track_id": 410,
-      "artist": "Syrup16g",
-      "title": "Reborn",
-      "movement": "NEW",
-      "days_at_number_1": 0,
-      "top10_streak": 1
-    },
-    {
-      "rank": 9,
-      "track_id": 701,
-      "artist": "シュガー・ベイブ",
-      "title": "今日はなんだか",
-      "movement": "↓5",
       "days_at_number_1": 0,
       "top10_streak": 5
     },
     {
-      "rank": 10,
-      "track_id": 563,
-      "artist": "ポルノグラフィティ",
-      "title": "サウダージ",
+      "rank": 6,
+      "track_id": 1663,
+      "artist": "MAD3",
+      "title": "Jack the Violence",
+      "movement": "↓4",
+      "days_at_number_1": 0,
+      "top10_streak": 7
+    },
+    {
+      "rank": 7,
+      "track_id": 410,
+      "artist": "Syrup16g",
+      "title": "Reborn",
+      "movement": "↑1",
+      "days_at_number_1": 0,
+      "top10_streak": 2
+    },
+    {
+      "rank": 8,
+      "track_id": 315,
+      "artist": "BEAT CRUSADERS",
+      "title": "HIT IN THE USA",
+      "movement": "↓2",
+      "days_at_number_1": 0,
+      "top10_streak": 4
+    },
+    {
+      "rank": 9,
+      "track_id": 124,
+      "artist": "Tempalay",
+      "title": "そなちね",
       "movement": "NEW",
       "days_at_number_1": 0,
       "top10_streak": 1
+    },
+    {
+      "rank": 10,
+      "track_id": 728,
+      "artist": "角松敏生",
+      "title": "If You Wanna Dance",
+      "movement": "↓3",
+      "days_at_number_1": 0,
+      "top10_streak": 7
     }
   ]
 }
